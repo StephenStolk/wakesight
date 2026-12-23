@@ -1,0 +1,6 @@
+{
+	"name":"wakesight",
+	"version":"0.0.1",
+	"description":"Local-first audit, replay and cost tool for AI coding agents (placeholder, work in progress)",
+	"license":"MIT"
+}
